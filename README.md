@@ -8,6 +8,7 @@ Explore 100 courses across 10 worlds, master shifting terrain, and chase your be
 
 ![Rage Run island homepage](screenshots/homepage.jpg)
 
+[![Build and test](https://github.com/Rounakwaiker/Rage-Run/actions/workflows/ci.yml/badge.svg)](https://github.com/Rounakwaiker/Rage-Run/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Phaser](https://img.shields.io/badge/Phaser_3-1A1A2E?style=flat-square)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -33,17 +34,6 @@ npm run dev
 ```
 
 Open the local address shown in the terminal. Select a gate on the island and choose **Play level**.
-
-## Launch
-
-Install Node.js 22.18 or newer and npm, then run
-
-```sh
-npm install
-npm run dev
-```
-
-Open the local address printed by Vite. The server also listens on your local network for device testing. Browser audio starts after your first interaction.
 
 For a production build and local preview
 
